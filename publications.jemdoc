@@ -1,11 +1,12 @@
 # jemdoc: menu{MENU}{publications.html}, nofooter  
 ==Publications 
 
-
-== 2026
+== 2027
 
 -  [https://arxiv.org/pdf/2612.06549 Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts] \n
 *Jianan Nie*, Peiyao Xiao, Kaiyi Ji, Peng Gao. KDD 2027
+
+== 2026
 
 -  [https://arxiv.org/pdf/2502.02748 ReciNet: Reciprocal Space-Aware Long-Range Modeling for Crystalline Property Prediction] \n
 *Jianan Nie*, Peiyao Xiao, Kaiyi Ji, Peng Gao. Transactions on Machine Learning Research (TMLR) 2026
